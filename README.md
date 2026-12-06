@@ -1,3 +1,5 @@
+![Memory for AI Agents](banner.png)
+
 # agent-memory
 
 **Persistent memory for AI agents: facts that stay, episodes that fade, recall by meaning — in one JSON file and pure Python.**
